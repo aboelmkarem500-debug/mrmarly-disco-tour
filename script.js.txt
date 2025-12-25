@@ -1,0 +1,15 @@
+function sendWhatsApp() {
+  let name = document.getElementById("name").value;
+  let phone = document.getElementById("phone").value;
+  let persons = document.getElementById("persons").value;
+
+  let message =
+    `حجز Disco Tour%n%0A` +
+    `الاسم: ${name}%0A` +
+    `الواتساب: ${phone}%0A` +
+    `عدد الأشخاص: ${persons}%0A` +
+    `الانطلاق 11 مساءً - من ريسبشن الفندق`;
+
+  let url = `https://wa.me/201200840518?text=${message}`;
+  window.open(url, "_blank");
+}
